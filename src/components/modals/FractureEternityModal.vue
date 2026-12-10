@@ -8,7 +8,7 @@ export default {
   },
   computed: {
     message() {
-      const eternity = formatPostFracture(Decimal.MAX_VALUE, 2);
+      const eternity = formatPostFracture(DC.BEMAX, 2);
       return `Fracturing Eternity will ^10 the antimatter hardcap.
       Currently the AM hardcap is: ${eternity}$
       After fracturing it will be: ${eternity}$
