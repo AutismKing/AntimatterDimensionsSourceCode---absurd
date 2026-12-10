@@ -553,7 +553,7 @@ export const Replicanti = {
       return ReplicantiUpgrade.galaxies.value.add(ReplicantiUpgrade.galaxies.extra);
     },
     get canBuyMore() {
-      if (!Replicanti.amount.gte(Decimal.NUMBER_MAX_VALUE)) return false;
+      if (!Replicanti.amount.gte(DC.NUMMAX)) return false;
       return this.bought.lt(this.max);
     },
     get areBeingBought() {
